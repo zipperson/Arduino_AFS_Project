@@ -12,7 +12,8 @@ Required NPK mixture was obtained by retrieving and comparing current soil nutri
 
 ## Mechanism
 <p align="center"
-<img width="480" height="669" alt="image" src="https://github.com/user-attachments/assets/487c28f6-16d9-4bac-90b4-f2e74787025b" />
+  <img src="https://github.com/user-attachments/assets/487c28f6-16d9-4bac-90b4-f2e74787025b" />
 </p>
+
 ---
 additional documentation link: https://drive.google.com/file/d/1HgV4Gwgm6kvyZTyVQoFMpuuwmjYqTRtp/view?usp=sharing
