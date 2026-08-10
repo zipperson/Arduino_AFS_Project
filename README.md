@@ -11,7 +11,7 @@ using an electrochemical NPK sensor.
 Required NPK mixture was obtained by retrieving and comparing current soil nutrient data to DA (Department of Agriculture) suggested soil nutrient content per plant. Mixtured is applied to plant via drip irrigation.
 
 ## Mechanism
-<p align="center"
+<p align="center">
   <img src="https://github.com/user-attachments/assets/487c28f6-16d9-4bac-90b4-f2e74787025b" />
 </p>
 
